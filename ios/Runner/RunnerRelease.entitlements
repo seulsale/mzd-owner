@@ -6,7 +6,7 @@
 	     (see docs/CARPLAY_ENTITLEMENT.md). Debug builds use Runner.entitlements, which has it. -->
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>group.com.jeronimotech.mzdOwner</string>
+		<string>group.com.seulsale.mzdOwner</string>
 	</array>
 </dict>
 </plist>

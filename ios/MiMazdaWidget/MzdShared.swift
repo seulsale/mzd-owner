@@ -5,7 +5,7 @@ import ActivityKit
 #endif
 
 enum MzdShared {
-  static let appGroup = "group.com.jeronimotech.mzdOwner"
+  static let appGroup = "group.com.seulsale.mzdOwner"
   static let statusKey = "mzd.status"
 }
 
